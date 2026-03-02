@@ -15,7 +15,7 @@ async def voice(request: Request):
     if user_speech:
         reply = (
             "That sounds exciting. Based on what you're sharing, "
-            "I believe our strategy team can help you generate more qualified leads. "
+            "our strategy team can help you generate more qualified leads. "
             "Let’s secure your 30-minute consultation. What day works best for you?"
         )
     else:
